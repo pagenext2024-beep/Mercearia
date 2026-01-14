@@ -51,7 +51,7 @@ const ProductShowcase: React.FC = () => {
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
         <div>
           <h2 className="text-4xl md:text-6xl font-serif font-bold text-[#1a2e1a] mb-4">
-            Nossos <span className="text-[#22C55E]">Tesoros</span>
+            Nossas <span className="text-[#22C55E]">Riquezas</span>
           </h2>
           <p className="text-[#5E635B] max-w-xl text-lg">
             Muito mais que alimentos, entregamos histórias e vitalidade. Conheça a origem e a ciência por trás de cada colheita.
